@@ -1,0 +1,137 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../dialog-date/5.0.0-alpha11/dialog-date-5.0.0-alpha11.module",
+    "group": "io.github.mflisar.composedialogs",
+    "module": "dialog-date",
+    "version": "5.0.0-alpha11",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.composedialogs",
+          "module": "ui-date",
+          "version": {
+            "requires": "5.0.0-alpha11"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "date.aar",
+          "url": "dialog-date-android-5.0.0-alpha11.aar",
+          "size": 29889,
+          "sha512": "897d85808c81d0fec7312d21b9b4d1294404b37fc177f1c3aa661d4841e1c84bfe546a90a2ccbb9fcc131e2c827bf78e67cfc21ee6f67a05c30023aead5e59c7",
+          "sha256": "4bc4a89a4aeb38892f92e3bbece19d6abfbfee86a8318155b1f8d9c5826960c5",
+          "sha1": "96141b53d5a58648222739c01599a5540f2e6b33",
+          "md5": "2d5deb993e945d8828713d09cbd0c66b"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.composedialogs",
+          "module": "ui-date",
+          "version": {
+            "requires": "5.0.0-alpha11"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material3",
+          "module": "material3",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material",
+          "module": "material-icons-core",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "io.github.mflisar.composedialogs",
+          "module": "core",
+          "version": {
+            "requires": "5.0.0-alpha11"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "date.aar",
+          "url": "dialog-date-android-5.0.0-alpha11.aar",
+          "size": 29889,
+          "sha512": "897d85808c81d0fec7312d21b9b4d1294404b37fc177f1c3aa661d4841e1c84bfe546a90a2ccbb9fcc131e2c827bf78e67cfc21ee6f67a05c30023aead5e59c7",
+          "sha256": "4bc4a89a4aeb38892f92e3bbece19d6abfbfee86a8318155b1f8d9c5826960c5",
+          "sha1": "96141b53d5a58648222739c01599a5540f2e6b33",
+          "md5": "2d5deb993e945d8828713d09cbd0c66b"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "date-android-sources.jar",
+          "url": "dialog-date-android-5.0.0-alpha11-sources.jar",
+          "size": 4777,
+          "sha512": "f14ebe1d9326e073cb49928a3a14b50c4772592bd5c84469fb8d40438c0f59fab94cbc768242b931cc43666edc36591d620f8f1e54913b0bf3fe36123ab95ce2",
+          "sha256": "73ca7d7b55c76c88081607919377f0ff0e3ee721f352635614b497e72ee2d58b",
+          "sha1": "37877c0834da756a33901f6986e206b83b691f12",
+          "md5": "39c35a82f99d2cb9a5547e6297239a30"
+        }
+      ]
+    }
+  ]
+}
