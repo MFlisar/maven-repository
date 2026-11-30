@@ -1,0 +1,267 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../styled-composedialog/0.0.1-alpha45/styled-composedialog-0.0.1-alpha45.module",
+    "group": "io.github.mflisar.composestyled",
+    "module": "styled-composedialog",
+    "version": "0.0.1-alpha45",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.composestyled",
+          "module": "core",
+          "version": {
+            "requires": "0.0.1-alpha45"
+          }
+        },
+        {
+          "group": "io.github.mflisar.composedialogs",
+          "module": "ui-date",
+          "version": {
+            "requires": "5.0.0-alpha11"
+          }
+        },
+        {
+          "group": "io.github.mflisar.composedialogs",
+          "module": "ui-time",
+          "version": {
+            "requires": "5.0.0-alpha11"
+          }
+        },
+        {
+          "group": "io.github.mflisar.composedialogs",
+          "module": "ui-color",
+          "version": {
+            "requires": "5.0.0-alpha11"
+          }
+        },
+        {
+          "group": "io.github.mflisar.composedialogs",
+          "module": "ui-frequency",
+          "version": {
+            "requires": "5.0.0-alpha11"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "composedialogs-wasm-js.klib",
+          "url": "styled-composedialog-wasm-js-0.0.1-alpha45.klib",
+          "size": 258120,
+          "sha512": "48f4e2785047e1d9e35b7d3bc11b174f917d40f105d00e44b31f063f8a3631dd1c993f0542f79b19ec4c2a566670670915bd520d145b15b35e23ac5a97ccde9a",
+          "sha256": "654e728503a03a5de757c6bd4b5e0f0d0bb76f485cd92f72618a700fe51cc598",
+          "sha1": "d19400d932cdcd2b1214548754ab7a54e198409d",
+          "md5": "40fa0a8d77e99551c89de0a93f08b396"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.composestyled",
+          "module": "core",
+          "version": {
+            "requires": "0.0.1-alpha45"
+          }
+        },
+        {
+          "group": "io.github.mflisar.composedialogs",
+          "module": "ui-date",
+          "version": {
+            "requires": "5.0.0-alpha11"
+          }
+        },
+        {
+          "group": "io.github.mflisar.composedialogs",
+          "module": "ui-time",
+          "version": {
+            "requires": "5.0.0-alpha11"
+          }
+        },
+        {
+          "group": "io.github.mflisar.composedialogs",
+          "module": "ui-color",
+          "version": {
+            "requires": "5.0.0-alpha11"
+          }
+        },
+        {
+          "group": "io.github.mflisar.composedialogs",
+          "module": "ui-frequency",
+          "version": {
+            "requires": "5.0.0-alpha11"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.components",
+          "module": "components-resources",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui-backhandler",
+          "version": {
+            "requires": "1.12.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "composedialogs-wasm-js.klib",
+          "url": "styled-composedialog-wasm-js-0.0.1-alpha45.klib",
+          "size": 258120,
+          "sha512": "48f4e2785047e1d9e35b7d3bc11b174f917d40f105d00e44b31f063f8a3631dd1c993f0542f79b19ec4c2a566670670915bd520d145b15b35e23ac5a97ccde9a",
+          "sha256": "654e728503a03a5de757c6bd4b5e0f0d0bb76f485cd92f72618a700fe51cc598",
+          "sha1": "d19400d932cdcd2b1214548754ab7a54e198409d",
+          "md5": "40fa0a8d77e99551c89de0a93f08b396"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "files": [
+        {
+          "name": "composedialogs-wasm-js-sources.jar",
+          "url": "styled-composedialog-wasm-js-0.0.1-alpha45-sources.jar",
+          "size": 33749,
+          "sha512": "a182ce32a2689a34a65983f8607de819ada8e06dc03fa91116d5eddef1b5ed744433e1c10600b2c0a2f43bac66971dcbde78b6618f5932b071b6b4945a38b00d",
+          "sha256": "795a560ada5f1ad7ed9e5e4123ecd2204c0c473b12b67ea04c8bdcefdf643f76",
+          "sha1": "e2aa9babb910743d048933f76b3b325bdfc17bec",
+          "md5": "c8d5613bf1fc85493366f0e528917d96"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresourcesjs",
+        "org.gradle.usage": "kotlin-multiplatformresourcesjs",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.composestyled",
+          "module": "core",
+          "version": {
+            "requires": "0.0.1-alpha45"
+          }
+        },
+        {
+          "group": "io.github.mflisar.composedialogs",
+          "module": "ui-date",
+          "version": {
+            "requires": "5.0.0-alpha11"
+          }
+        },
+        {
+          "group": "io.github.mflisar.composedialogs",
+          "module": "ui-time",
+          "version": {
+            "requires": "5.0.0-alpha11"
+          }
+        },
+        {
+          "group": "io.github.mflisar.composedialogs",
+          "module": "ui-color",
+          "version": {
+            "requires": "5.0.0-alpha11"
+          }
+        },
+        {
+          "group": "io.github.mflisar.composedialogs",
+          "module": "ui-frequency",
+          "version": {
+            "requires": "5.0.0-alpha11"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.components",
+          "module": "components-resources",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui-backhandler",
+          "version": {
+            "requires": "1.12.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "composedialogs.kotlin_resources.zip",
+          "url": "styled-composedialog-wasm-js-0.0.1-alpha45-kotlin_resources.kotlin_resources.zip",
+          "size": 3139,
+          "sha512": "f7a5d46d4dba5b15f9c6396dee4ad34ab90b5f05193d43d02323293467e4f195b150b09ee44f0ded3ead1e8188d62d606c88ffaeceb542720cfe8e24b4fbac52",
+          "sha256": "a841b9a13a338d213090d69863327076c7df4a5deff40d5e18a5c2496f68f51c",
+          "sha1": "9c9f024206803e54b948ac93ca8efdf0c4e4c63c",
+          "md5": "ec0719071ac5b161811dd27ff1fe01f0"
+        }
+      ]
+    }
+  ]
+}
