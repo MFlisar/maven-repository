@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../diff/8.0.0-alpha19/diff-8.0.0-alpha19.module",
+    "group": "io.github.mflisar.toolbox",
+    "module": "diff",
+    "version": "8.0.0-alpha19",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "core",
+          "version": {
+            "requires": "8.0.0-alpha19"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "diff-jvm.jar",
+          "url": "diff-jvm-8.0.0-alpha19.jar",
+          "size": 58377,
+          "sha512": "a723ceb3ec4cdff7c3892fe5cb4fa1c08618b7317e3c7a909bed83d8f8572badba113f8ffb7ca5d5acd6cb8568fd0343e357854eaa3982f95826bce9481c9782",
+          "sha256": "542c6611e10a85c55b9c47c94b9c3c880efc6515ccb5b57b6debfd6f0e5e81c4",
+          "sha1": "542b92466a0678e5379947788a662c73d80d14e0",
+          "md5": "ec958132f54f5bb2be45ae895ce86e8b"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "core",
+          "version": {
+            "requires": "8.0.0-alpha19"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "diff-jvm.jar",
+          "url": "diff-jvm-8.0.0-alpha19.jar",
+          "size": 58377,
+          "sha512": "a723ceb3ec4cdff7c3892fe5cb4fa1c08618b7317e3c7a909bed83d8f8572badba113f8ffb7ca5d5acd6cb8568fd0343e357854eaa3982f95826bce9481c9782",
+          "sha256": "542c6611e10a85c55b9c47c94b9c3c880efc6515ccb5b57b6debfd6f0e5e81c4",
+          "sha1": "542b92466a0678e5379947788a662c73d80d14e0",
+          "md5": "ec958132f54f5bb2be45ae895ce86e8b"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "diff-jvm-sources.jar",
+          "url": "diff-jvm-8.0.0-alpha19-sources.jar",
+          "size": 6400,
+          "sha512": "3e32bc18c7a49c18747060731b78292a94945a12198621d26e720b65c5489093884a127c4726360bf0c3341cc4d7e42cb1ed5e328fac182cbabd075f38241ed1",
+          "sha256": "608a17826dcf96586dd0ff211ef37aa8e8fbe9446d3995dd79600142594354e6",
+          "sha1": "50779a3aab15dfe479fafb844a6d96f36b6413a8",
+          "md5": "f2d271fd1a154de1d9398e0187b28213"
+        }
+      ]
+    }
+  ]
+}
