@@ -1,0 +1,123 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../foundation/0.0.1-alpha48/foundation-0.0.1-alpha48.module",
+    "group": "io.github.mflisar.composestyled",
+    "module": "foundation",
+    "version": "0.0.1-alpha48",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.composestyled",
+          "module": "core",
+          "version": {
+            "requires": "0.0.1-alpha48"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "foundation-jvm.jar",
+          "url": "foundation-jvm-0.0.1-alpha48.jar",
+          "size": 765054,
+          "sha512": "2834277fee3c6bbd3818ab6d3ecb1cd0f321431c79ce69cb3e6d3bce84e7ad2494dfd10322497e9b6e594458ca0afdf0573f81b5e8b5ab93c24facac2cbe3901",
+          "sha256": "cb8b75b68b64ff856c8ed05b7e42d968a998c908807a2e332422b07891da2537",
+          "sha1": "553e8806255d7c0c290bc16920553c4d866332e6",
+          "md5": "4795e69d38044ac33575f6c707f4e8eb"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.composestyled",
+          "module": "core",
+          "version": {
+            "requires": "0.0.1-alpha48"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui-backhandler",
+          "version": {
+            "requires": "1.12.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "foundation-jvm.jar",
+          "url": "foundation-jvm-0.0.1-alpha48.jar",
+          "size": 765054,
+          "sha512": "2834277fee3c6bbd3818ab6d3ecb1cd0f321431c79ce69cb3e6d3bce84e7ad2494dfd10322497e9b6e594458ca0afdf0573f81b5e8b5ab93c24facac2cbe3901",
+          "sha256": "cb8b75b68b64ff856c8ed05b7e42d968a998c908807a2e332422b07891da2537",
+          "sha1": "553e8806255d7c0c290bc16920553c4d866332e6",
+          "md5": "4795e69d38044ac33575f6c707f4e8eb"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "foundation-jvm-sources.jar",
+          "url": "foundation-jvm-0.0.1-alpha48-sources.jar",
+          "size": 80265,
+          "sha512": "9a0adadded438134b80ad219178fc7bd33e88464ab0f1465955edbcf01eb1bcb08a4befea3ad9f6d83b14d62fc2e6cc3d4eb0eb60006dc5b98d9a334497e3395",
+          "sha256": "722563210fd5f14405ef7b2add90172a637c70fe84434ccc7428c4db21ae6d07",
+          "sha1": "c6611c1c9b692414b168cf1a717f0f6f9549968c",
+          "md5": "24d6d01e0adfb29bbff57c4c4bc116e0"
+        }
+      ]
+    }
+  ]
+}
