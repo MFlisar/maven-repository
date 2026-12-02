@@ -11,7 +11,7 @@ Latest version per artifact group, including prereleases, taken from the most re
 | Artifact group | Latest version | Repository |
 | --- | --- | --- |
 | [io.github.mflisar.composedialogs](https://github.com/MFlisar/maven-repository/tree/main/artifacts/io/github/mflisar/composedialogs) | <code>5.0.0-alpha11</code> | [ComposeDialogs](https://github.com/MFlisar/ComposeDialogs) |
-| [io.github.mflisar.composestyled](https://github.com/MFlisar/maven-repository/tree/main/artifacts/io/github/mflisar/composestyled) | <code>0.0.1-alpha47</code> | [ComposeStyled](https://github.com/MFlisar/ComposeStyled) |
+| [io.github.mflisar.composestyled](https://github.com/MFlisar/maven-repository/tree/main/artifacts/io/github/mflisar/composestyled) | <code>0.0.1-alpha48</code> | [ComposeStyled](https://github.com/MFlisar/ComposeStyled) |
 | [io.github.mflisar.composetable](https://github.com/MFlisar/maven-repository/tree/main/artifacts/io/github/mflisar/composetable) | <code>0.0.1-alpha06</code> | [ComposeTable](https://github.com/MFlisar/ComposeTable) |
 | [io.github.mflisar.composethemer](https://github.com/MFlisar/maven-repository/tree/main/artifacts/io/github/mflisar/composethemer) | <code>2.0.1-testonly</code> | [ComposeThemer](https://github.com/MFlisar/ComposeThemer) |
 | [io.github.mflisar.kmpdevtools](https://github.com/MFlisar/maven-repository/tree/main/artifacts/io/github/mflisar/kmpdevtools) | <code>9.4.2</code> | [kmp-devtools](https://github.com/MFlisar/kmp-devtools) |
