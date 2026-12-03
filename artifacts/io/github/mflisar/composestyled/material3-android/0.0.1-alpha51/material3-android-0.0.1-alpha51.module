@@ -1,0 +1,158 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../material3/0.0.1-alpha51/material3-0.0.1-alpha51.module",
+    "group": "io.github.mflisar.composestyled",
+    "module": "material3",
+    "version": "0.0.1-alpha51",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.composestyled",
+          "module": "core",
+          "version": {
+            "requires": "0.0.1-alpha51"
+          }
+        },
+        {
+          "group": "io.github.mflisar.composestyled",
+          "module": "theme-material3",
+          "version": {
+            "requires": "0.0.1-alpha51"
+          }
+        },
+        {
+          "group": "io.github.mflisar.composestyled",
+          "module": "iconset-material3",
+          "version": {
+            "requires": "0.0.1-alpha51"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "material3.aar",
+          "url": "material3-android-0.0.1-alpha51.aar",
+          "size": 411580,
+          "sha512": "1f4bfff846db4ca4ed5485f2b9ef66f92f379c1cfbdb86a09de448e407796ad4040e1fc281c4e2979bfead81011fa6d3ee70d89811c4ed9d40e5c1d884bb0040",
+          "sha256": "3056271bc4268c45f11fdf242659434163b52f584d381cfdab26cec822b6ff5d",
+          "sha1": "c16ed5e31cbc17655c581eaa387714dc3d8441ef",
+          "md5": "9bc32a5d007083b73454c1d00ade21f7"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.composestyled",
+          "module": "core",
+          "version": {
+            "requires": "0.0.1-alpha51"
+          }
+        },
+        {
+          "group": "io.github.mflisar.composestyled",
+          "module": "theme-material3",
+          "version": {
+            "requires": "0.0.1-alpha51"
+          }
+        },
+        {
+          "group": "io.github.mflisar.composestyled",
+          "module": "iconset-material3",
+          "version": {
+            "requires": "0.0.1-alpha51"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "io.github.mflisar.composestyled",
+          "module": "foundation",
+          "version": {
+            "requires": "0.0.1-alpha51"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material3",
+          "module": "material3",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "material3.aar",
+          "url": "material3-android-0.0.1-alpha51.aar",
+          "size": 411580,
+          "sha512": "1f4bfff846db4ca4ed5485f2b9ef66f92f379c1cfbdb86a09de448e407796ad4040e1fc281c4e2979bfead81011fa6d3ee70d89811c4ed9d40e5c1d884bb0040",
+          "sha256": "3056271bc4268c45f11fdf242659434163b52f584d381cfdab26cec822b6ff5d",
+          "sha1": "c16ed5e31cbc17655c581eaa387714dc3d8441ef",
+          "md5": "9bc32a5d007083b73454c1d00ade21f7"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "material3-android-sources.jar",
+          "url": "material3-android-0.0.1-alpha51-sources.jar",
+          "size": 51985,
+          "sha512": "84070dd5e86fa5aebc33c41166d4bd121e91c5b1212a9807551feef57301b1017ab54fbc5b76f15f4198a8ccaaa0563f1e2408851e72267592cef2c7dc180e12",
+          "sha256": "d00de82f989f70ff95e2b1b829b0119d36eb026361087cb22ce8aa35f2618a0c",
+          "sha1": "c6b9f7ce9100f7047c71662cdc660f6956fdb6e8",
+          "md5": "8af1a59fa536851bc5a061ffdad5948a"
+        }
+      ]
+    }
+  ]
+}
