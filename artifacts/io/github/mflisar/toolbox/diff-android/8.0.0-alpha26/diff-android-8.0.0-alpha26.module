@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../diff/8.0.0-alpha26/diff-8.0.0-alpha26.module",
+    "group": "io.github.mflisar.toolbox",
+    "module": "diff",
+    "version": "8.0.0-alpha26",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "core",
+          "version": {
+            "requires": "8.0.0-alpha26"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "diff.aar",
+          "url": "diff-android-8.0.0-alpha26.aar",
+          "size": 55249,
+          "sha512": "6d9403ded93ec5082c05f0fcbff042c4b2066690a979a941afbd23ed749b46d1c380d3a839aded2fbdfa49c39be4c2494a81143e880cdd7fc8494e516c52bc1c",
+          "sha256": "bc904bbaa2e9804bbcf8ec56152ba34ec9f885b09ddea4cb531b011130115817",
+          "sha1": "704b1131998a17bdea95f34df1aca5ecddbdd34b",
+          "md5": "4bfcc04178f7f3897f815afb8db6c181"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "core",
+          "version": {
+            "requires": "8.0.0-alpha26"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "diff.aar",
+          "url": "diff-android-8.0.0-alpha26.aar",
+          "size": 55249,
+          "sha512": "6d9403ded93ec5082c05f0fcbff042c4b2066690a979a941afbd23ed749b46d1c380d3a839aded2fbdfa49c39be4c2494a81143e880cdd7fc8494e516c52bc1c",
+          "sha256": "bc904bbaa2e9804bbcf8ec56152ba34ec9f885b09ddea4cb531b011130115817",
+          "sha1": "704b1131998a17bdea95f34df1aca5ecddbdd34b",
+          "md5": "4bfcc04178f7f3897f815afb8db6c181"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "diff-android-sources.jar",
+          "url": "diff-android-8.0.0-alpha26-sources.jar",
+          "size": 6400,
+          "sha512": "3e32bc18c7a49c18747060731b78292a94945a12198621d26e720b65c5489093884a127c4726360bf0c3341cc4d7e42cb1ed5e328fac182cbabd075f38241ed1",
+          "sha256": "608a17826dcf96586dd0ff211ef37aa8e8fbe9446d3995dd79600142594354e6",
+          "sha1": "50779a3aab15dfe479fafb844a6d96f36b6413a8",
+          "md5": "f2d271fd1a154de1d9398e0187b28213"
+        }
+      ]
+    }
+  ]
+}
