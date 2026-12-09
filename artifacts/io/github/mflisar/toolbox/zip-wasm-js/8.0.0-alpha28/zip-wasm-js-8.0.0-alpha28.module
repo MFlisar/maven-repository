@@ -1,0 +1,151 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../zip/8.0.0-alpha28/zip-8.0.0-alpha28.module",
+    "group": "io.github.mflisar.toolbox",
+    "module": "zip",
+    "version": "8.0.0-alpha28",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.9.3"
+          }
+        },
+        {
+          "group": "io.github.mflisar.lumberjack",
+          "module": "core",
+          "version": {
+            "requires": "12.0.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "zip-wasm-js.klib",
+          "url": "zip-wasm-js-8.0.0-alpha28.klib",
+          "size": 9897,
+          "sha512": "d5c47a2e37bdaaa650c2e793eb922e98957c44bb6dd6d1d03e91c4ebcc2e2e1d66c404efa632358a20acacf936e95822b9febda3c4220e99b8cddfbc43c5ddf3",
+          "sha256": "a8cdbcee40a8e6b058be0dee5f5cc501723b3e4b44ea944cda17b29596d86cc1",
+          "sha1": "c089941c13404cfd5848024f99aaa0fd7dcc2ec1",
+          "md5": "3111c103b72aee3031e2c6bef7677e92"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.9.3"
+          }
+        },
+        {
+          "group": "io.github.mflisar.lumberjack",
+          "module": "core",
+          "version": {
+            "requires": "12.0.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-core",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "core",
+          "version": {
+            "requires": "8.0.0-alpha28"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "zip-wasm-js.klib",
+          "url": "zip-wasm-js-8.0.0-alpha28.klib",
+          "size": 9897,
+          "sha512": "d5c47a2e37bdaaa650c2e793eb922e98957c44bb6dd6d1d03e91c4ebcc2e2e1d66c404efa632358a20acacf936e95822b9febda3c4220e99b8cddfbc43c5ddf3",
+          "sha256": "a8cdbcee40a8e6b058be0dee5f5cc501723b3e4b44ea944cda17b29596d86cc1",
+          "sha1": "c089941c13404cfd5848024f99aaa0fd7dcc2ec1",
+          "md5": "3111c103b72aee3031e2c6bef7677e92"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "files": [
+        {
+          "name": "zip-wasm-js-sources.jar",
+          "url": "zip-wasm-js-8.0.0-alpha28-sources.jar",
+          "size": 2816,
+          "sha512": "4613f7227277cb1df90466b5461f003c7b7b32ed42353b6f9fadf457816fa5fabfa019a79f4848cb8e7238576ba93f966fe76bd011e55d478e921c6b617b432d",
+          "sha256": "386c040924b41224854f7c107c7f2f1ae4c47f5ac8290e655ee48323e157ad74",
+          "sha1": "902325ad15cb0f42a178de281d25021e6ade5b8d",
+          "md5": "e781bb6af2bcd1292ebe834e473f803c"
+        }
+      ]
+    }
+  ]
+}

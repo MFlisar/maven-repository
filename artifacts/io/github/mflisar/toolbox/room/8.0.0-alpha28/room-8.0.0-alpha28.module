@@ -1,0 +1,283 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.mflisar.toolbox",
+    "module": "room",
+    "version": "8.0.0-alpha28",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.room",
+          "module": "room-runtime",
+          "version": {
+            "requires": "2.8.5"
+          }
+        },
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "core",
+          "version": {
+            "requires": "8.0.0-alpha28"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "room-metadata.jar",
+          "url": "room-8.0.0-alpha28.jar",
+          "size": 19645,
+          "sha512": "8f693a19ac36a84b4ac4906021b41c0aa1b528d6fb479dd40012339a0a2ff3cc64e6ba600507f70a4f85a9221fd070652dff77400b618063c132031a81c2b1d5",
+          "sha256": "b004b63fdd80c024df940f85e59c74e6972780fa8646ea62ffaf860e5dbce261",
+          "sha1": "8f5341901b2ee64cb95811de3c7d4cf6656f1a38",
+          "md5": "6ea2815a6b4fb2a31d69a79158adf1ec"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "room-kotlin-sources.jar",
+          "url": "room-8.0.0-alpha28-sources.jar",
+          "size": 18938,
+          "sha512": "e7c9107c08aa84f0c62391c3503905b00d5f7fbae4ed12b730de2c86cdeee3105c516d52c808833daedfdb282fdf8e4dceff8ff6c4c002fe3d046ee960fe6bfa",
+          "sha256": "7542398532d6b2332333c1dbfb30e0371beb4027b3874b78701e13d72541bf02",
+          "sha1": "07f073536a29acc86ec61b9c69390537c0427680",
+          "md5": "15abb01353a49ad776873822c3fce31c"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../room-android/8.0.0-alpha28/room-android-8.0.0-alpha28.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "room-android",
+        "version": "8.0.0-alpha28"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../room-android/8.0.0-alpha28/room-android-8.0.0-alpha28.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "room-android",
+        "version": "8.0.0-alpha28"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../room-android/8.0.0-alpha28/room-android-8.0.0-alpha28.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "room-android",
+        "version": "8.0.0-alpha28"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../room-iosarm64/8.0.0-alpha28/room-iosarm64-8.0.0-alpha28.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "room-iosarm64",
+        "version": "8.0.0-alpha28"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../room-iosarm64/8.0.0-alpha28/room-iosarm64-8.0.0-alpha28.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "room-iosarm64",
+        "version": "8.0.0-alpha28"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../room-iosarm64/8.0.0-alpha28/room-iosarm64-8.0.0-alpha28.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "room-iosarm64",
+        "version": "8.0.0-alpha28"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../room-iossimulatorarm64/8.0.0-alpha28/room-iossimulatorarm64-8.0.0-alpha28.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "room-iossimulatorarm64",
+        "version": "8.0.0-alpha28"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../room-iossimulatorarm64/8.0.0-alpha28/room-iossimulatorarm64-8.0.0-alpha28.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "room-iossimulatorarm64",
+        "version": "8.0.0-alpha28"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../room-iossimulatorarm64/8.0.0-alpha28/room-iossimulatorarm64-8.0.0-alpha28.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "room-iossimulatorarm64",
+        "version": "8.0.0-alpha28"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../room-jvm/8.0.0-alpha28/room-jvm-8.0.0-alpha28.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "room-jvm",
+        "version": "8.0.0-alpha28"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../room-jvm/8.0.0-alpha28/room-jvm-8.0.0-alpha28.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "room-jvm",
+        "version": "8.0.0-alpha28"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../room-jvm/8.0.0-alpha28/room-jvm-8.0.0-alpha28.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "room-jvm",
+        "version": "8.0.0-alpha28"
+      }
+    }
+  ]
+}
