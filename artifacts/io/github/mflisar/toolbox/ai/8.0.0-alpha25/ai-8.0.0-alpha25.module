@@ -1,0 +1,429 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.mflisar.toolbox",
+    "module": "ai",
+    "version": "8.0.0-alpha25",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.components",
+          "module": "components-resources",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-core",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "io.github.mflisar.composestyled",
+          "module": "core",
+          "version": {
+            "requires": "0.0.1-alpha56"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "room",
+          "version": {
+            "requires": "8.0.0-alpha25"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ai-metadata.jar",
+          "url": "ai-8.0.0-alpha25.jar",
+          "size": 22995,
+          "sha512": "92a019d9ee22965bd844aee272ed9ac03425569390cdcaaaa35a414a89c12159e851945707f5c7ab77ea09b6c74d71758989391e01da4aaa517233859d042700",
+          "sha256": "4ffafff0b2f074f0b22b3874a4372f78d2d79ae6bf0ffa2843dcb29cd751bf08",
+          "sha1": "669c981ab311005fdcb16f495285b655b34309de",
+          "md5": "de5ea4af5623ffcf44e6909d1c11938a"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "ai-kotlin-sources.jar",
+          "url": "ai-8.0.0-alpha25-sources.jar",
+          "size": 26379,
+          "sha512": "775980a2b72220d127335b19fcaf508e2100d150b0edc1bf4a2ea3967ea4b3d20f04050dcff347f138f7f1b2bebfd11667cfc11e002412d4ea295003b2b8a8bd",
+          "sha256": "76605ba8d341a9824ea539c791dc95f5aa27aa9e63d8df91bb584305bf591cc0",
+          "sha1": "0180c6057eb9c0e64178df5ae629328f26edc44f",
+          "md5": "16d057ed958c984328d5267703b3100c"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../ai-android/8.0.0-alpha25/ai-android-8.0.0-alpha25.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "ai-android",
+        "version": "8.0.0-alpha25"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../ai-android/8.0.0-alpha25/ai-android-8.0.0-alpha25.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "ai-android",
+        "version": "8.0.0-alpha25"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../ai-android/8.0.0-alpha25/ai-android-8.0.0-alpha25.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "ai-android",
+        "version": "8.0.0-alpha25"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../ai-iosarm64/8.0.0-alpha25/ai-iosarm64-8.0.0-alpha25.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "ai-iosarm64",
+        "version": "8.0.0-alpha25"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../ai-iosarm64/8.0.0-alpha25/ai-iosarm64-8.0.0-alpha25.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "ai-iosarm64",
+        "version": "8.0.0-alpha25"
+      }
+    },
+    {
+      "name": "iosArm64ResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresources",
+        "org.gradle.usage": "kotlin-multiplatformresources",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../ai-iosarm64/8.0.0-alpha25/ai-iosarm64-8.0.0-alpha25.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "ai-iosarm64",
+        "version": "8.0.0-alpha25"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../ai-iosarm64/8.0.0-alpha25/ai-iosarm64-8.0.0-alpha25.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "ai-iosarm64",
+        "version": "8.0.0-alpha25"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../ai-iossimulatorarm64/8.0.0-alpha25/ai-iossimulatorarm64-8.0.0-alpha25.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "ai-iossimulatorarm64",
+        "version": "8.0.0-alpha25"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../ai-iossimulatorarm64/8.0.0-alpha25/ai-iossimulatorarm64-8.0.0-alpha25.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "ai-iossimulatorarm64",
+        "version": "8.0.0-alpha25"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresources",
+        "org.gradle.usage": "kotlin-multiplatformresources",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../ai-iossimulatorarm64/8.0.0-alpha25/ai-iossimulatorarm64-8.0.0-alpha25.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "ai-iossimulatorarm64",
+        "version": "8.0.0-alpha25"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../ai-iossimulatorarm64/8.0.0-alpha25/ai-iossimulatorarm64-8.0.0-alpha25.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "ai-iossimulatorarm64",
+        "version": "8.0.0-alpha25"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../ai-jvm/8.0.0-alpha25/ai-jvm-8.0.0-alpha25.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "ai-jvm",
+        "version": "8.0.0-alpha25"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../ai-jvm/8.0.0-alpha25/ai-jvm-8.0.0-alpha25.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "ai-jvm",
+        "version": "8.0.0-alpha25"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../ai-jvm/8.0.0-alpha25/ai-jvm-8.0.0-alpha25.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "ai-jvm",
+        "version": "8.0.0-alpha25"
+      }
+    },
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../ai-wasm-js/8.0.0-alpha25/ai-wasm-js-8.0.0-alpha25.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "ai-wasm-js",
+        "version": "8.0.0-alpha25"
+      }
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../ai-wasm-js/8.0.0-alpha25/ai-wasm-js-8.0.0-alpha25.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "ai-wasm-js",
+        "version": "8.0.0-alpha25"
+      }
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../ai-wasm-js/8.0.0-alpha25/ai-wasm-js-8.0.0-alpha25.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "ai-wasm-js",
+        "version": "8.0.0-alpha25"
+      }
+    },
+    {
+      "name": "wasmJsResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresourcesjs",
+        "org.gradle.usage": "kotlin-multiplatformresourcesjs",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../ai-wasm-js/8.0.0-alpha25/ai-wasm-js-8.0.0-alpha25.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "ai-wasm-js",
+        "version": "8.0.0-alpha25"
+      }
+    }
+  ]
+}
