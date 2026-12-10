@@ -1,0 +1,242 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../ai/8.0.0-alpha30/ai-8.0.0-alpha30.module",
+    "group": "io.github.mflisar.toolbox",
+    "module": "ai",
+    "version": "8.0.0-alpha30",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.components",
+          "module": "components-resources",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-core",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "io.github.mflisar.composestyled",
+          "module": "core",
+          "version": {
+            "requires": "0.0.1-alpha56"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        },
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "room",
+          "version": {
+            "requires": "8.0.0-alpha30"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ai-jvm.jar",
+          "url": "ai-jvm-8.0.0-alpha30.jar",
+          "size": 229614,
+          "sha512": "b360262bfdcce1f305cab7a9396f36cdb52b936798ee6660ae3dc090d63e5538c8baa145ef856de735cbf63281d977bfe1dcddcdd9362804f16ca992b431af35",
+          "sha256": "e4d181b4be6e2b90a9534ffff2b418441bef4ef4887cff4a9370970696b359f1",
+          "sha1": "c62d2f149806f695183b873529860b415dd6eb48",
+          "md5": "2b752bdf87eb6a63223753c007240f75"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.components",
+          "module": "components-resources",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-core",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "io.github.mflisar.composestyled",
+          "module": "core",
+          "version": {
+            "requires": "0.0.1-alpha56"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        },
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "room",
+          "version": {
+            "requires": "8.0.0-alpha30"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui-backhandler",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material",
+          "module": "material-icons-extended",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.8.0"
+          }
+        },
+        {
+          "group": "io.github.mflisar.lumberjack",
+          "module": "core",
+          "version": {
+            "requires": "12.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ai-jvm.jar",
+          "url": "ai-jvm-8.0.0-alpha30.jar",
+          "size": 229614,
+          "sha512": "b360262bfdcce1f305cab7a9396f36cdb52b936798ee6660ae3dc090d63e5538c8baa145ef856de735cbf63281d977bfe1dcddcdd9362804f16ca992b431af35",
+          "sha256": "e4d181b4be6e2b90a9534ffff2b418441bef4ef4887cff4a9370970696b359f1",
+          "sha1": "c62d2f149806f695183b873529860b415dd6eb48",
+          "md5": "2b752bdf87eb6a63223753c007240f75"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "ai-jvm-sources.jar",
+          "url": "ai-jvm-8.0.0-alpha30-sources.jar",
+          "size": 27720,
+          "sha512": "7eed7e3d3ef0cec1b9851be9dc30ed54c57c258aae921910fee07852fd069cd29bf6f5865d26cd6c76b4cd58cb8e4624278fb093b206d39b8e30293db374615f",
+          "sha256": "6b7384e2406b04be8ecb0513b64cb051ea977a0d60a8092373500bb9c774e0bf",
+          "sha1": "2ec1ef2b1db1e7e7de4fcec6b9845f3348853e44",
+          "md5": "fbbbd9cde9babd9b86d8b09858e55bcd"
+        }
+      ]
+    }
+  ]
+}

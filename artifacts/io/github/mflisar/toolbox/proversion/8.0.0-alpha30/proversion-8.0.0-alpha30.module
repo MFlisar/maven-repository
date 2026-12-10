@@ -1,0 +1,262 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.mflisar.toolbox",
+    "module": "proversion",
+    "version": "8.0.0-alpha30",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "core",
+          "version": {
+            "requires": "8.0.0-alpha30"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "proversion-metadata.jar",
+          "url": "proversion-8.0.0-alpha30.jar",
+          "size": 9471,
+          "sha512": "3b9b1e24abdc1d7160d108c544a9922675480ed682b1d6525280db863def2d9efb094f5d890aebeb5e0b20c249964e957d0e4e53cd7cd7e1511e1a89f831b448",
+          "sha256": "695f02510e830198b075c4549e60f9fec45d2bad3b7289cb8f35c6c522b6bd9b",
+          "sha1": "c1acbe6fc1eed56953c2375bc85f7714b5ec8bbe",
+          "md5": "b7e7c78ef3ee95384822df701245c546"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "proversion-kotlin-sources.jar",
+          "url": "proversion-8.0.0-alpha30-sources.jar",
+          "size": 11603,
+          "sha512": "3f8bca143fe4eec2628a394721ae04fb8d9cdd6873da5ad9822220623894220be76a5a842d39250045d98f17ffe99fa39e21020334f18ecdd864a2b60edd29ec",
+          "sha256": "106d10d6531897cfc48dee465255dbbc43bc2e5c38514432e13554ef77acb25b",
+          "sha1": "2ee246af07709c37cdc051d1b67c89b5192e9ea5",
+          "md5": "806362350276cc71059096f9e686681a"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../proversion-android/8.0.0-alpha30/proversion-android-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "proversion-android",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../proversion-android/8.0.0-alpha30/proversion-android-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "proversion-android",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../proversion-android/8.0.0-alpha30/proversion-android-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "proversion-android",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../proversion-iosarm64/8.0.0-alpha30/proversion-iosarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "proversion-iosarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../proversion-iosarm64/8.0.0-alpha30/proversion-iosarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "proversion-iosarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosArm64ResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresources",
+        "org.gradle.usage": "kotlin-multiplatformresources",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../proversion-iosarm64/8.0.0-alpha30/proversion-iosarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "proversion-iosarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../proversion-iosarm64/8.0.0-alpha30/proversion-iosarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "proversion-iosarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../proversion-iossimulatorarm64/8.0.0-alpha30/proversion-iossimulatorarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "proversion-iossimulatorarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../proversion-iossimulatorarm64/8.0.0-alpha30/proversion-iossimulatorarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "proversion-iossimulatorarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresources",
+        "org.gradle.usage": "kotlin-multiplatformresources",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../proversion-iossimulatorarm64/8.0.0-alpha30/proversion-iossimulatorarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "proversion-iossimulatorarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../proversion-iossimulatorarm64/8.0.0-alpha30/proversion-iossimulatorarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "proversion-iossimulatorarm64",
+        "version": "8.0.0-alpha30"
+      }
+    }
+  ]
+}

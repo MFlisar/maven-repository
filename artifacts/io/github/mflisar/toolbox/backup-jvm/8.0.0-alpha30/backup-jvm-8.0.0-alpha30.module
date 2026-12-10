@@ -1,0 +1,186 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../backup/8.0.0-alpha30/backup-8.0.0-alpha30.module",
+    "group": "io.github.mflisar.toolbox",
+    "module": "backup",
+    "version": "8.0.0-alpha30",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.kmpparcelize",
+          "module": "library",
+          "version": {
+            "requires": "2.0.0"
+          }
+        },
+        {
+          "group": "io.github.mflisar.composestyled",
+          "module": "styled-composedialog",
+          "version": {
+            "requires": "0.0.1-alpha56"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "backup-jvm.jar",
+          "url": "backup-jvm-8.0.0-alpha30.jar",
+          "size": 90108,
+          "sha512": "c9604af31a9fd97be207aaca90918b30fe7fe3972b8dd54710ce774c0f654514102c3cc3252111e2dfe39b94507971113946454bcf67be63a6e529f335560375",
+          "sha256": "57043962633f48ff3d856504085519b888881d80557a89ab1589d71859377606",
+          "sha1": "d6e426f553e7063ae9e1271027b8db81d9a7b211",
+          "md5": "3307e2ce11ce8e8456f2a53b377d129e"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.kmpparcelize",
+          "module": "library",
+          "version": {
+            "requires": "2.0.0"
+          }
+        },
+        {
+          "group": "io.github.mflisar.composestyled",
+          "module": "styled-composedialog",
+          "version": {
+            "requires": "0.0.1-alpha56"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.8.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "core",
+          "version": {
+            "requires": "8.0.0-alpha30"
+          }
+        },
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "zip",
+          "version": {
+            "requires": "8.0.0-alpha30"
+          }
+        },
+        {
+          "group": "io.github.mflisar.lumberjack",
+          "module": "core",
+          "version": {
+            "requires": "12.0.0"
+          }
+        },
+        {
+          "group": "io.github.vinceglb",
+          "module": "filekit-dialogs-compose",
+          "version": {
+            "requires": "0.17.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "backup-jvm.jar",
+          "url": "backup-jvm-8.0.0-alpha30.jar",
+          "size": 90108,
+          "sha512": "c9604af31a9fd97be207aaca90918b30fe7fe3972b8dd54710ce774c0f654514102c3cc3252111e2dfe39b94507971113946454bcf67be63a6e529f335560375",
+          "sha256": "57043962633f48ff3d856504085519b888881d80557a89ab1589d71859377606",
+          "sha1": "d6e426f553e7063ae9e1271027b8db81d9a7b211",
+          "md5": "3307e2ce11ce8e8456f2a53b377d129e"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "backup-jvm-sources.jar",
+          "url": "backup-jvm-8.0.0-alpha30-sources.jar",
+          "size": 13888,
+          "sha512": "cfda300d158b067109bd3adc39b986cf6963eb3f3839b4aa7890c4e71d6b33ddbded39f4f9f24deee9de28d4d67137d2af08c2deea6ec4075306b1261466dae3",
+          "sha256": "f6c2431fa364f3b036f64b316f7ba1418fbb219a614be8cff92aefb55872e0ca",
+          "sha1": "a00660a1e04972697266c8e070bbda1199b31513",
+          "md5": "ae03a77c518a8445c67b04268b9cec66"
+        }
+      ]
+    }
+  ]
+}

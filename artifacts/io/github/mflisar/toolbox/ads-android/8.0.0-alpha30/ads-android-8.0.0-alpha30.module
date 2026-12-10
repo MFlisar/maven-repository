@@ -1,0 +1,137 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../ads/8.0.0-alpha30/ads-8.0.0-alpha30.module",
+    "group": "io.github.mflisar.toolbox",
+    "module": "ads",
+    "version": "8.0.0-alpha30",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ads.aar",
+          "url": "ads-android-8.0.0-alpha30.aar",
+          "size": 22923,
+          "sha512": "5a71ba4843c353ee4a110dd60d6527238b0d925505ca0c92e1a5e7df11f9439ee4bf4ff8bfe1e90cf759987d1b88a8e5b267b3073e8a98c845fd5155fbd1a9a1",
+          "sha256": "343690f0daf0cf9ec0696f907fe5b5a753bba2c430634b17a758c3ad09de6a84",
+          "sha1": "7e785487417e52efe9c0c33ea2681125d696097a",
+          "md5": "96b58ad063063a9b5afbf60325f7c369"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-ads",
+          "version": {
+            "requires": "25.5.0"
+          }
+        },
+        {
+          "group": "com.google.android.ump",
+          "module": "user-messaging-platform",
+          "version": {
+            "requires": "4.0.0"
+          }
+        },
+        {
+          "group": "app.lexilabs.basic",
+          "module": "basic-ads",
+          "version": {
+            "requires": "1.2.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "core",
+          "version": {
+            "requires": "8.0.0-alpha30"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ads.aar",
+          "url": "ads-android-8.0.0-alpha30.aar",
+          "size": 22923,
+          "sha512": "5a71ba4843c353ee4a110dd60d6527238b0d925505ca0c92e1a5e7df11f9439ee4bf4ff8bfe1e90cf759987d1b88a8e5b267b3073e8a98c845fd5155fbd1a9a1",
+          "sha256": "343690f0daf0cf9ec0696f907fe5b5a753bba2c430634b17a758c3ad09de6a84",
+          "sha1": "7e785487417e52efe9c0c33ea2681125d696097a",
+          "md5": "96b58ad063063a9b5afbf60325f7c369"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "ads-android-sources.jar",
+          "url": "ads-android-8.0.0-alpha30-sources.jar",
+          "size": 4629,
+          "sha512": "6165d5324c05537936441c52665235d1b2548efecfaccc87ffe551af7960091981f5cb163bfbf24fbef753c420e980570b000ba9231d6914447de54aa805fb6a",
+          "sha256": "1a7840c36881d3a87edaf0ba1b31f9af6ba2cc4f346b9e53ff5b40e588f32171",
+          "sha1": "a479762887573075ade2b019bdacbd640fd2b02c",
+          "md5": "87782cfeb8977e8f65d5375cfad147ea"
+        }
+      ]
+    }
+  ]
+}

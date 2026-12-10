@@ -1,0 +1,197 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../coil/8.0.0-alpha30/coil-8.0.0-alpha30.module",
+    "group": "io.github.mflisar.toolbox",
+    "module": "coil",
+    "version": "8.0.0-alpha30",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "io.coil-kt.coil3",
+          "module": "coil-core",
+          "version": {
+            "requires": "3.7.0"
+          }
+        },
+        {
+          "group": "io.coil-kt.coil3",
+          "module": "coil-compose",
+          "version": {
+            "requires": "3.7.0"
+          }
+        },
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "core",
+          "version": {
+            "requires": "8.0.0-alpha30"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "coil-wasm-js.klib",
+          "url": "coil-wasm-js-8.0.0-alpha30.klib",
+          "size": 54783,
+          "sha512": "3f97325907c4138c54d9745e5087b0f76ceddc7ba621c0a53d1db8fc88e1ee5e5bd9e1a530c961005e3fba7f735f09785a5118c68c1105be0b1b0f3052251e6e",
+          "sha256": "3bc8ca7678e3d1536a1e844e940fff931049728bc3e4719332be62ebe526e461",
+          "sha1": "72ac29fa252a5118befa3b1ef067aacf6983459c",
+          "md5": "ad8ee4635b65a3d1e6efeaa802ac8f1c"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "io.coil-kt.coil3",
+          "module": "coil-core",
+          "version": {
+            "requires": "3.7.0"
+          }
+        },
+        {
+          "group": "io.coil-kt.coil3",
+          "module": "coil-compose",
+          "version": {
+            "requires": "3.7.0"
+          }
+        },
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "core",
+          "version": {
+            "requires": "8.0.0-alpha30"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "coil-wasm-js.klib",
+          "url": "coil-wasm-js-8.0.0-alpha30.klib",
+          "size": 54783,
+          "sha512": "3f97325907c4138c54d9745e5087b0f76ceddc7ba621c0a53d1db8fc88e1ee5e5bd9e1a530c961005e3fba7f735f09785a5118c68c1105be0b1b0f3052251e6e",
+          "sha256": "3bc8ca7678e3d1536a1e844e940fff931049728bc3e4719332be62ebe526e461",
+          "sha1": "72ac29fa252a5118befa3b1ef067aacf6983459c",
+          "md5": "ad8ee4635b65a3d1e6efeaa802ac8f1c"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "files": [
+        {
+          "name": "coil-wasm-js-sources.jar",
+          "url": "coil-wasm-js-8.0.0-alpha30-sources.jar",
+          "size": 8315,
+          "sha512": "7c928d64a073ffd22669f0fadffec422bd84c9f09b566ade00468fbcae4f0707517266a4217fd41f1bef17bf42c349ca2be619a4701f2acd0fa4e9a7d6d277ea",
+          "sha256": "f01c56fc29c793f6c4f17e614e8559e741685362839a386428b1754ca4d8a339",
+          "sha1": "ec9378189bc41c0ed95b6093bed3f42fc9878001",
+          "md5": "9810d0bf4726cd18b619c0fbf527c6fc"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresourcesjs",
+        "org.gradle.usage": "kotlin-multiplatformresourcesjs",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "io.coil-kt.coil3",
+          "module": "coil-core",
+          "version": {
+            "requires": "3.7.0"
+          }
+        },
+        {
+          "group": "io.coil-kt.coil3",
+          "module": "coil-compose",
+          "version": {
+            "requires": "3.7.0"
+          }
+        },
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "core",
+          "version": {
+            "requires": "8.0.0-alpha30"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "coil.kotlin_resources.zip",
+          "url": "coil-wasm-js-8.0.0-alpha30-kotlin_resources.kotlin_resources.zip",
+          "size": 344,
+          "sha512": "71bab0f7c96c8b1164c26a4afb01ef22bc677a62dc0e422a745cd91b849d8b1f1fcfb705afe38bf4a589f92365e766ffc7d456593a04f7f9b406854ab5574f12",
+          "sha256": "9be98d12cc0d5f20992efeed3a71edfc34d42d6d011b3676f1bcb9c9d2eaed11",
+          "sha1": "5214d875c1d7067d01d352aa1a808dc353786de3",
+          "md5": "d8ecf995e362fd61ae7a093f1e80a79e"
+        }
+      ]
+    }
+  ]
+}

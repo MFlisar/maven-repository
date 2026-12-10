@@ -1,0 +1,123 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../csv/8.0.0-alpha30/csv-8.0.0-alpha30.module",
+    "group": "io.github.mflisar.toolbox",
+    "module": "csv",
+    "version": "8.0.0-alpha30",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "core",
+          "version": {
+            "requires": "8.0.0-alpha30"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "csv.aar",
+          "url": "csv-android-8.0.0-alpha30.aar",
+          "size": 11232,
+          "sha512": "0ee4a8ab5da3bd9515a802d0d1939a89c61afdc90f6df94eb2c7d031e55b6f810a0c7a35f3f4e40b865342002f21d9cf8c7ace3aa7c63caecd6c90e32bb44380",
+          "sha256": "528cd8e766889ffe008b6dc5db1f7ea388fc2f4678ab0b77f08a6f02030df525",
+          "sha1": "141793b7dc9261e9105f525a8d368760a2c22877",
+          "md5": "f57212c36440fc7b8c1edafc6ada3756"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "core",
+          "version": {
+            "requires": "8.0.0-alpha30"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        },
+        {
+          "group": "org.apache.commons",
+          "module": "commons-csv",
+          "version": {
+            "requires": "1.14.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "csv.aar",
+          "url": "csv-android-8.0.0-alpha30.aar",
+          "size": 11232,
+          "sha512": "0ee4a8ab5da3bd9515a802d0d1939a89c61afdc90f6df94eb2c7d031e55b6f810a0c7a35f3f4e40b865342002f21d9cf8c7ace3aa7c63caecd6c90e32bb44380",
+          "sha256": "528cd8e766889ffe008b6dc5db1f7ea388fc2f4678ab0b77f08a6f02030df525",
+          "sha1": "141793b7dc9261e9105f525a8d368760a2c22877",
+          "md5": "f57212c36440fc7b8c1edafc6ada3756"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "csv-android-sources.jar",
+          "url": "csv-android-8.0.0-alpha30-sources.jar",
+          "size": 2167,
+          "sha512": "23dae2b76a94b0b3df41a60a166f8b8f6a683e393d015a7aa0dff5b5200b075759b0db43ebb0e6b4fe4cea1459153e5cd50f811e7af2cb9992ab4ce9485e3020",
+          "sha256": "e3dbc1692c485aa68061bd47dc7c95d88d5b4a6359fd8611513d7de8d7bb3ade",
+          "sha1": "86e1027e263272ef0b1388303e97de1db53f78c5",
+          "md5": "17a9dbe1e9a673078dda2e1a1e7c3c5b"
+        }
+      ]
+    }
+  ]
+}

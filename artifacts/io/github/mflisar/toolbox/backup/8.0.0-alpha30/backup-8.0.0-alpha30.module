@@ -1,0 +1,455 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.mflisar.toolbox",
+    "module": "backup",
+    "version": "8.0.0-alpha30",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.kmpparcelize",
+          "module": "library",
+          "version": {
+            "requires": "2.0.0"
+          }
+        },
+        {
+          "group": "io.github.mflisar.composestyled",
+          "module": "styled-composedialog",
+          "version": {
+            "requires": "0.0.1-alpha56"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "backup-metadata.jar",
+          "url": "backup-8.0.0-alpha30.jar",
+          "size": 14610,
+          "sha512": "8ca3af5dccf8ee6c16ad4f55eae5ef4d5e8afcd18bd0d8c287b924dd035eadbaf75d7c4328955d99a616875fec3e6f377f28044dec0aa28ae8814124d525822a",
+          "sha256": "d4cc534d8b427b5cc0a563f7030864bba039e4daa981fa02de64745b5a8ec34a",
+          "sha1": "be444e062551a99a5762949f58e30f47f2da1c50",
+          "md5": "50976006a1e3d7af20f2bf89aaea3927"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "backup-kotlin-sources.jar",
+          "url": "backup-8.0.0-alpha30-sources.jar",
+          "size": 14110,
+          "sha512": "18fa5ab2afc14fa052d19f6d6e45c53f4046da5cc1cb015ae8dd05c51820faabdad63af59a09958ece8e43846c808ee0a4172f4482685da95e1fd7f8d2f4aa7b",
+          "sha256": "022a93810ad0b50f8a53932cba2ae54c5849f62c7ee4ddb4cb7b254fa852c3a2",
+          "sha1": "e18eb5a0752263630ec5735942d8e0c95cc54bf9",
+          "md5": "c947344d532b81d3911ce02bfe76b897"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../backup-android/8.0.0-alpha30/backup-android-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "backup-android",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../backup-android/8.0.0-alpha30/backup-android-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "backup-android",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../backup-android/8.0.0-alpha30/backup-android-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "backup-android",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../backup-iosarm64/8.0.0-alpha30/backup-iosarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "backup-iosarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../backup-iosarm64/8.0.0-alpha30/backup-iosarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "backup-iosarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosArm64ResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresources",
+        "org.gradle.usage": "kotlin-multiplatformresources",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../backup-iosarm64/8.0.0-alpha30/backup-iosarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "backup-iosarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../backup-iosarm64/8.0.0-alpha30/backup-iosarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "backup-iosarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../backup-iossimulatorarm64/8.0.0-alpha30/backup-iossimulatorarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "backup-iossimulatorarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../backup-iossimulatorarm64/8.0.0-alpha30/backup-iossimulatorarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "backup-iossimulatorarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresources",
+        "org.gradle.usage": "kotlin-multiplatformresources",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../backup-iossimulatorarm64/8.0.0-alpha30/backup-iossimulatorarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "backup-iossimulatorarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../backup-iossimulatorarm64/8.0.0-alpha30/backup-iossimulatorarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "backup-iossimulatorarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../backup-jvm/8.0.0-alpha30/backup-jvm-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "backup-jvm",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../backup-jvm/8.0.0-alpha30/backup-jvm-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "backup-jvm",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../backup-jvm/8.0.0-alpha30/backup-jvm-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "backup-jvm",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "macosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../backup-macosarm64/8.0.0-alpha30/backup-macosarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "backup-macosarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "macosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../backup-macosarm64/8.0.0-alpha30/backup-macosarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "backup-macosarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "macosArm64ResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresources",
+        "org.gradle.usage": "kotlin-multiplatformresources",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../backup-macosarm64/8.0.0-alpha30/backup-macosarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "backup-macosarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "macosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../backup-macosarm64/8.0.0-alpha30/backup-macosarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "backup-macosarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../backup-wasm-js/8.0.0-alpha30/backup-wasm-js-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "backup-wasm-js",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../backup-wasm-js/8.0.0-alpha30/backup-wasm-js-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "backup-wasm-js",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../backup-wasm-js/8.0.0-alpha30/backup-wasm-js-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "backup-wasm-js",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "wasmJsResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresourcesjs",
+        "org.gradle.usage": "kotlin-multiplatformresourcesjs",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../backup-wasm-js/8.0.0-alpha30/backup-wasm-js-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "backup-wasm-js",
+        "version": "8.0.0-alpha30"
+      }
+    }
+  ]
+}

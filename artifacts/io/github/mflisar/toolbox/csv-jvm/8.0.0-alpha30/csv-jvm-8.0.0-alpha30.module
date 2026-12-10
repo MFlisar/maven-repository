@@ -1,0 +1,123 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../csv/8.0.0-alpha30/csv-8.0.0-alpha30.module",
+    "group": "io.github.mflisar.toolbox",
+    "module": "csv",
+    "version": "8.0.0-alpha30",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "core",
+          "version": {
+            "requires": "8.0.0-alpha30"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "csv-jvm.jar",
+          "url": "csv-jvm-8.0.0-alpha30.jar",
+          "size": 11553,
+          "sha512": "f93e07e3bb0b034b996614ef184485caaec731d6f6677e9207ddaa534206fde3a265f861ef9e84702399e4ef6eda25031d2a84eef6bfbe7adeee8d7d543b3391",
+          "sha256": "cb9e7ee17edfcf164993ce580849bca5fe8986645568e5adb0d554de600bca79",
+          "sha1": "bf4461095dcf72732d26d5752161bc1f466e7cf6",
+          "md5": "35aea918ebf5a9bd97697e3ec9b8e3a3"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "core",
+          "version": {
+            "requires": "8.0.0-alpha30"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        },
+        {
+          "group": "org.apache.commons",
+          "module": "commons-csv",
+          "version": {
+            "requires": "1.14.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "csv-jvm.jar",
+          "url": "csv-jvm-8.0.0-alpha30.jar",
+          "size": 11553,
+          "sha512": "f93e07e3bb0b034b996614ef184485caaec731d6f6677e9207ddaa534206fde3a265f861ef9e84702399e4ef6eda25031d2a84eef6bfbe7adeee8d7d543b3391",
+          "sha256": "cb9e7ee17edfcf164993ce580849bca5fe8986645568e5adb0d554de600bca79",
+          "sha1": "bf4461095dcf72732d26d5752161bc1f466e7cf6",
+          "md5": "35aea918ebf5a9bd97697e3ec9b8e3a3"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "csv-jvm-sources.jar",
+          "url": "csv-jvm-8.0.0-alpha30-sources.jar",
+          "size": 2167,
+          "sha512": "23dae2b76a94b0b3df41a60a166f8b8f6a683e393d015a7aa0dff5b5200b075759b0db43ebb0e6b4fe4cea1459153e5cd50f811e7af2cb9992ab4ce9485e3020",
+          "sha256": "e3dbc1692c485aa68061bd47dc7c95d88d5b4a6359fd8611513d7de8d7bb3ade",
+          "sha1": "86e1027e263272ef0b1388303e97de1db53f78c5",
+          "md5": "17a9dbe1e9a673078dda2e1a1e7c3c5b"
+        }
+      ]
+    }
+  ]
+}

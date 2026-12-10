@@ -1,0 +1,455 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.mflisar.toolbox",
+    "module": "form",
+    "version": "8.0.0-alpha30",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.composestyled",
+          "module": "core",
+          "version": {
+            "requires": "0.0.1-alpha56"
+          }
+        },
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "core",
+          "version": {
+            "requires": "8.0.0-alpha30"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "form-metadata.jar",
+          "url": "form-8.0.0-alpha30.jar",
+          "size": 17699,
+          "sha512": "284a262cc54b81364b76bfc508d441560ba96c6421d1a899c32f86421d073a259477d461b280cdafdb77f25199c470078df175d0786e44f5e3cc0e032c586d58",
+          "sha256": "166a317826f8b32ade254cb32a68a514f97e9d0dffe7059541ddac021324bcce",
+          "sha1": "cf63ebc628668f8ca172da42d519a97b8925da53",
+          "md5": "6f6047b789ccff9066d5112bf431852d"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "form-kotlin-sources.jar",
+          "url": "form-8.0.0-alpha30-sources.jar",
+          "size": 15304,
+          "sha512": "d37dd76b4baf5edee355e70bad1ab84db23786ee1f2e171144162904dc938c846ed7d75dfa27a663d8c6c2acf765342408e34035fc1267017d8228eb0341b1c7",
+          "sha256": "f89746a1d9ba40aa79f490a3ce09252e4a138212bb19f7dac2218e4d852370c7",
+          "sha1": "9a1c29893b17050330a74087206bb203f77af1fc",
+          "md5": "f18403703524a76582b580d4f48dc34d"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../form-android/8.0.0-alpha30/form-android-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "form-android",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../form-android/8.0.0-alpha30/form-android-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "form-android",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../form-android/8.0.0-alpha30/form-android-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "form-android",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../form-iosarm64/8.0.0-alpha30/form-iosarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "form-iosarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../form-iosarm64/8.0.0-alpha30/form-iosarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "form-iosarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosArm64ResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresources",
+        "org.gradle.usage": "kotlin-multiplatformresources",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../form-iosarm64/8.0.0-alpha30/form-iosarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "form-iosarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../form-iosarm64/8.0.0-alpha30/form-iosarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "form-iosarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../form-iossimulatorarm64/8.0.0-alpha30/form-iossimulatorarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "form-iossimulatorarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../form-iossimulatorarm64/8.0.0-alpha30/form-iossimulatorarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "form-iossimulatorarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresources",
+        "org.gradle.usage": "kotlin-multiplatformresources",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../form-iossimulatorarm64/8.0.0-alpha30/form-iossimulatorarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "form-iossimulatorarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../form-iossimulatorarm64/8.0.0-alpha30/form-iossimulatorarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "form-iossimulatorarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../form-jvm/8.0.0-alpha30/form-jvm-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "form-jvm",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../form-jvm/8.0.0-alpha30/form-jvm-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "form-jvm",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../form-jvm/8.0.0-alpha30/form-jvm-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "form-jvm",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "macosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../form-macosarm64/8.0.0-alpha30/form-macosarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "form-macosarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "macosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../form-macosarm64/8.0.0-alpha30/form-macosarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "form-macosarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "macosArm64ResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresources",
+        "org.gradle.usage": "kotlin-multiplatformresources",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../form-macosarm64/8.0.0-alpha30/form-macosarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "form-macosarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "macosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../form-macosarm64/8.0.0-alpha30/form-macosarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "form-macosarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../form-wasm-js/8.0.0-alpha30/form-wasm-js-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "form-wasm-js",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../form-wasm-js/8.0.0-alpha30/form-wasm-js-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "form-wasm-js",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../form-wasm-js/8.0.0-alpha30/form-wasm-js-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "form-wasm-js",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "wasmJsResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresourcesjs",
+        "org.gradle.usage": "kotlin-multiplatformresourcesjs",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../form-wasm-js/8.0.0-alpha30/form-wasm-js-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "form-wasm-js",
+        "version": "8.0.0-alpha30"
+      }
+    }
+  ]
+}

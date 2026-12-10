@@ -1,0 +1,448 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.mflisar.toolbox",
+    "module": "diff",
+    "version": "8.0.0-alpha30",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "core",
+          "version": {
+            "requires": "8.0.0-alpha30"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "diff-metadata.jar",
+          "url": "diff-8.0.0-alpha30.jar",
+          "size": 7142,
+          "sha512": "986ac4499c4cf7bb87056b084bc8b39dcc8778416ec12aaa43038b2011b46663b29d20bd844ac72f1ddfc89e3e30b0250b0eef00d4a2f71b44869b4a025e952d",
+          "sha256": "c38107f958cb833166297f7f5a1c23fdfbcc62d7c381770902c27aa429eddeb3",
+          "sha1": "9592b049f622f963dd0d2255f3efc8b535324061",
+          "md5": "d80020eee3bb26d9e87c9c0fd8bb7485"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "diff-kotlin-sources.jar",
+          "url": "diff-8.0.0-alpha30-sources.jar",
+          "size": 6400,
+          "sha512": "3e32bc18c7a49c18747060731b78292a94945a12198621d26e720b65c5489093884a127c4726360bf0c3341cc4d7e42cb1ed5e328fac182cbabd075f38241ed1",
+          "sha256": "608a17826dcf96586dd0ff211ef37aa8e8fbe9446d3995dd79600142594354e6",
+          "sha1": "50779a3aab15dfe479fafb844a6d96f36b6413a8",
+          "md5": "f2d271fd1a154de1d9398e0187b28213"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../diff-android/8.0.0-alpha30/diff-android-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "diff-android",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../diff-android/8.0.0-alpha30/diff-android-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "diff-android",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../diff-android/8.0.0-alpha30/diff-android-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "diff-android",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../diff-iosarm64/8.0.0-alpha30/diff-iosarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "diff-iosarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../diff-iosarm64/8.0.0-alpha30/diff-iosarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "diff-iosarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosArm64ResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresources",
+        "org.gradle.usage": "kotlin-multiplatformresources",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../diff-iosarm64/8.0.0-alpha30/diff-iosarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "diff-iosarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../diff-iosarm64/8.0.0-alpha30/diff-iosarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "diff-iosarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../diff-iossimulatorarm64/8.0.0-alpha30/diff-iossimulatorarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "diff-iossimulatorarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../diff-iossimulatorarm64/8.0.0-alpha30/diff-iossimulatorarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "diff-iossimulatorarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresources",
+        "org.gradle.usage": "kotlin-multiplatformresources",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../diff-iossimulatorarm64/8.0.0-alpha30/diff-iossimulatorarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "diff-iossimulatorarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../diff-iossimulatorarm64/8.0.0-alpha30/diff-iossimulatorarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "diff-iossimulatorarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../diff-jvm/8.0.0-alpha30/diff-jvm-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "diff-jvm",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../diff-jvm/8.0.0-alpha30/diff-jvm-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "diff-jvm",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../diff-jvm/8.0.0-alpha30/diff-jvm-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "diff-jvm",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "macosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../diff-macosarm64/8.0.0-alpha30/diff-macosarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "diff-macosarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "macosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../diff-macosarm64/8.0.0-alpha30/diff-macosarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "diff-macosarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "macosArm64ResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresources",
+        "org.gradle.usage": "kotlin-multiplatformresources",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../diff-macosarm64/8.0.0-alpha30/diff-macosarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "diff-macosarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "macosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../diff-macosarm64/8.0.0-alpha30/diff-macosarm64-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "diff-macosarm64",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../diff-wasm-js/8.0.0-alpha30/diff-wasm-js-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "diff-wasm-js",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../diff-wasm-js/8.0.0-alpha30/diff-wasm-js-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "diff-wasm-js",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../diff-wasm-js/8.0.0-alpha30/diff-wasm-js-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "diff-wasm-js",
+        "version": "8.0.0-alpha30"
+      }
+    },
+    {
+      "name": "wasmJsResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresourcesjs",
+        "org.gradle.usage": "kotlin-multiplatformresourcesjs",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../diff-wasm-js/8.0.0-alpha30/diff-wasm-js-8.0.0-alpha30.module",
+        "group": "io.github.mflisar.toolbox",
+        "module": "diff-wasm-js",
+        "version": "8.0.0-alpha30"
+      }
+    }
+  ]
+}

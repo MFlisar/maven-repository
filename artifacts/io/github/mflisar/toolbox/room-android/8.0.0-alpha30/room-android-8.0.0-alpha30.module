@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../room/8.0.0-alpha30/room-8.0.0-alpha30.module",
+    "group": "io.github.mflisar.toolbox",
+    "module": "room",
+    "version": "8.0.0-alpha30",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.room",
+          "module": "room-runtime",
+          "version": {
+            "requires": "2.8.5"
+          }
+        },
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "core",
+          "version": {
+            "requires": "8.0.0-alpha30"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "room.aar",
+          "url": "room-android-8.0.0-alpha30.aar",
+          "size": 150322,
+          "sha512": "641ce68888a3e86a78247bac96f2dc46b084cd8d4adce194e7d0426d1f2f4ce3f9e6f1934cd8a8a100544090182ed93bef46a1815705d8cd37dee752747d92a5",
+          "sha256": "6a47c42313ae93bbfad7ed79e67f7dd86115940d95f4b6b3a306ad86559648cd",
+          "sha1": "91fd189cfc8105c09d39b9450773875a4fed863b",
+          "md5": "629f39038277da246c139faeb5cba0be"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.room",
+          "module": "room-runtime",
+          "version": {
+            "requires": "2.8.5"
+          }
+        },
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "core",
+          "version": {
+            "requires": "8.0.0-alpha30"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "room.aar",
+          "url": "room-android-8.0.0-alpha30.aar",
+          "size": 150322,
+          "sha512": "641ce68888a3e86a78247bac96f2dc46b084cd8d4adce194e7d0426d1f2f4ce3f9e6f1934cd8a8a100544090182ed93bef46a1815705d8cd37dee752747d92a5",
+          "sha256": "6a47c42313ae93bbfad7ed79e67f7dd86115940d95f4b6b3a306ad86559648cd",
+          "sha1": "91fd189cfc8105c09d39b9450773875a4fed863b",
+          "md5": "629f39038277da246c139faeb5cba0be"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "room-android-sources.jar",
+          "url": "room-android-8.0.0-alpha30-sources.jar",
+          "size": 19286,
+          "sha512": "29ef6855f9daea31571e530d73eedb710d001c01bc54bd9fbb3bc36e0af4d0153ae10b31ed6789dc0a5998afd32940b8037b53e191ca3931747690c253f54174",
+          "sha256": "e1ded02bf8281ee157d1bb02d72bf211b443e1b9c391e108ba6f42ce89a81c93",
+          "sha1": "a36297e1b47bf572012907e146457dc158e4075e",
+          "md5": "94be0dd16969c5c631b8816763c985b7"
+        }
+      ]
+    }
+  ]
+}
