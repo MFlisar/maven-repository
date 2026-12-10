@@ -1,0 +1,183 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../tasks/8.0.0-alpha29/tasks-8.0.0-alpha29.module",
+    "group": "io.github.mflisar.toolbox",
+    "module": "tasks",
+    "version": "8.0.0-alpha29",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "core",
+          "version": {
+            "requires": "8.0.0-alpha29"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tasks-wasm-js.klib",
+          "url": "tasks-wasm-js-8.0.0-alpha29.klib",
+          "size": 196962,
+          "sha512": "5adb79724edce415074961cfd8c90502b1965951c3c5ba796bb5af4ec889ca21664cc61039a958eeac75182c341004085ee3bc876373a3d7fb125599759b94c3",
+          "sha256": "4f19b7062f393652d03dc22edd1c4691abd6ddf1b977826af34dbffb9b1895b6",
+          "sha1": "554fc2a02dfb231f7da8cc7f1a05dcb48a27ea9e",
+          "md5": "4d84a21c7a394ada3f244fbf66653b77"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "core",
+          "version": {
+            "requires": "8.0.0-alpha29"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material",
+          "module": "material-icons-core",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material",
+          "module": "material-icons-extended",
+          "version": {
+            "requires": "1.7.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tasks-wasm-js.klib",
+          "url": "tasks-wasm-js-8.0.0-alpha29.klib",
+          "size": 196962,
+          "sha512": "5adb79724edce415074961cfd8c90502b1965951c3c5ba796bb5af4ec889ca21664cc61039a958eeac75182c341004085ee3bc876373a3d7fb125599759b94c3",
+          "sha256": "4f19b7062f393652d03dc22edd1c4691abd6ddf1b977826af34dbffb9b1895b6",
+          "sha1": "554fc2a02dfb231f7da8cc7f1a05dcb48a27ea9e",
+          "md5": "4d84a21c7a394ada3f244fbf66653b77"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "files": [
+        {
+          "name": "tasks-wasm-js-sources.jar",
+          "url": "tasks-wasm-js-8.0.0-alpha29-sources.jar",
+          "size": 25679,
+          "sha512": "c4ce701615e6684ba86ac5613337436d16c54ff84d7237ae25b7a52f9a20b032b96e72137ca3c5b230638cb164da7b93de32ab0426d2a4416fb441fe2fba1021",
+          "sha256": "04ad54c32f508e3e45cc5046c219703e93b83ed5b1dcb042d4b3b1d87971aae8",
+          "sha1": "da4c2d30bd787143d9df1daf3b8d084f1374fdd7",
+          "md5": "57e3537164694968edbf197641c1dd07"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresourcesjs",
+        "org.gradle.usage": "kotlin-multiplatformresourcesjs",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "core",
+          "version": {
+            "requires": "8.0.0-alpha29"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material",
+          "module": "material-icons-core",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material",
+          "module": "material-icons-extended",
+          "version": {
+            "requires": "1.7.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tasks.kotlin_resources.zip",
+          "url": "tasks-wasm-js-8.0.0-alpha29-kotlin_resources.kotlin_resources.zip",
+          "size": 346,
+          "sha512": "be13fec37838853cb61ab1283d936dfd2a1f69050cfebcf92199c2c5180b1aa7918d80e7e64462f135259b388b6a9356bcef00b86f9648c4e645a91d13b37420",
+          "sha256": "cf5901a6d80b8a626c4dbc6f81e916613be9d0283b1b8523f6d0fc262a66aab9",
+          "sha1": "78d7d4c5589b94ce27eedd19dba2732ddce38b6e",
+          "md5": "33fadcb263b8ffb1b231d34e2a9d1661"
+        }
+      ]
+    }
+  ]
+}
