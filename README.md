@@ -14,9 +14,9 @@ Latest version per artifact group, including prereleases, taken from the most re
 | [io.github.mflisar.composestyled](https://github.com/MFlisar/maven-repository/tree/main/artifacts/io/github/mflisar/composestyled) | <code>0.0.1-alpha56</code> | [ComposeStyled](https://github.com/MFlisar/ComposeStyled) |
 | [io.github.mflisar.composetable](https://github.com/MFlisar/maven-repository/tree/main/artifacts/io/github/mflisar/composetable) | <code>0.0.1-alpha06</code> | [ComposeTable](https://github.com/MFlisar/ComposeTable) |
 | [io.github.mflisar.composethemer](https://github.com/MFlisar/maven-repository/tree/main/artifacts/io/github/mflisar/composethemer) | <code>2.0.1-testonly</code> | [ComposeThemer](https://github.com/MFlisar/ComposeThemer) |
-| [io.github.mflisar.kmpdevtools](https://github.com/MFlisar/maven-repository/tree/main/artifacts/io/github/mflisar/kmpdevtools) | <code>9.4.9</code> | [kmp-devtools](https://github.com/MFlisar/kmp-devtools) |
-| [io.github.mflisar.kmpdevtools.plugins-build-gradle](https://github.com/MFlisar/maven-repository/tree/main/artifacts/io/github/mflisar/kmpdevtools/plugins-build-gradle) | <code>9.4.9</code> | [kmp-devtools](https://github.com/MFlisar/kmp-devtools) |
-| [io.github.mflisar.kmpdevtools.plugins-settings-gradle](https://github.com/MFlisar/maven-repository/tree/main/artifacts/io/github/mflisar/kmpdevtools/plugins-settings-gradle) | <code>9.4.9</code> | [kmp-devtools](https://github.com/MFlisar/kmp-devtools) |
+| [io.github.mflisar.kmpdevtools](https://github.com/MFlisar/maven-repository/tree/main/artifacts/io/github/mflisar/kmpdevtools) | <code>9.5.0</code> | [kmp-devtools](https://github.com/MFlisar/kmp-devtools) |
+| [io.github.mflisar.kmpdevtools.plugins-build-gradle](https://github.com/MFlisar/maven-repository/tree/main/artifacts/io/github/mflisar/kmpdevtools/plugins-build-gradle) | <code>9.5.0</code> | [kmp-devtools](https://github.com/MFlisar/kmp-devtools) |
+| [io.github.mflisar.kmpdevtools.plugins-settings-gradle](https://github.com/MFlisar/maven-repository/tree/main/artifacts/io/github/mflisar/kmpdevtools/plugins-settings-gradle) | <code>9.5.0</code> | [kmp-devtools](https://github.com/MFlisar/kmp-devtools) |
 | [io.github.mflisar.toolbox](https://github.com/MFlisar/maven-repository/tree/main/artifacts/io/github/mflisar/toolbox) | <code>8.0.0-alpha29</code> | [Toolbox](https://github.com/MFlisar/Toolbox) |
 
 <!-- artifacts:end -->
