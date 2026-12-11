@@ -5,6 +5,22 @@ param(
 $ErrorActionPreference = 'Stop'
 $readmePath = Join-Path $RepositoryRoot 'README.md'
 $artifactsPath = Join-Path $RepositoryRoot 'artifacts'
+$exclusionsPath = Join-Path $RepositoryRoot 'artifact-exclusions.json'
+$config = Get-Content -LiteralPath $exclusionsPath -Raw | ConvertFrom-Json -AsHashtable
+if ($null -eq $config -or $config.exclusions -isnot [array]) {
+    throw "Expected an exclusions array in $exclusionsPath."
+}
+$excludedGroups = [System.Collections.Generic.HashSet[string]]::new([System.StringComparer]::Ordinal)
+foreach ($exclusion in $config.exclusions) {
+    if ($exclusion -isnot [System.Collections.IDictionary] -or
+        $exclusion.artifact -isnot [string] -or [string]::IsNullOrWhiteSpace($exclusion.artifact) -or
+        $exclusion.reason -isnot [string] -or [string]::IsNullOrWhiteSpace($exclusion.reason)) {
+        throw "Each exclusion in $exclusionsPath must have a non-empty artifact and reason."
+    }
+    if (-not $excludedGroups.Add($exclusion.artifact)) {
+        throw "Duplicate artifact '$($exclusion.artifact)' in $exclusionsPath."
+    }
+}
 $readme = [System.IO.File]::ReadAllText($readmePath)
 $pattern = '(?s)<!-- artifacts:start -->.*?<!-- artifacts:end -->'
 if ([regex]::Matches($readme, $pattern).Count -ne 1) {
@@ -27,6 +43,9 @@ $entries = @(
                 }
                 $group = [string] $metadata.metadata.groupId
                 $artifact = [string] $metadata.metadata.artifactId
+                if (-not [string]::IsNullOrWhiteSpace($group) -and $excludedGroups.Contains($group)) {
+                    return
+                }
                 $latest = [string] $metadata.metadata.versioning.latest
                 $updated = [string] $metadata.metadata.versioning.lastUpdated
                 if ([string]::IsNullOrWhiteSpace($group) -or

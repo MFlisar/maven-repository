@@ -27,6 +27,8 @@ function Add-Metadata($Group, $Artifact, $Version, $Updated, $RepositoryName, $R
 try {
     [System.IO.Directory]::CreateDirectory($root) | Out-Null
     $readmePath = Join-Path $root 'README.md'
+    $exclusionsPath = Join-Path $root 'artifact-exclusions.json'
+    [System.IO.File]::WriteAllText($exclusionsPath, '{"exclusions":[]}')
     $original = "# Repository`nBefore`n<!-- artifacts:start -->`n<!-- artifacts:end -->`nAfter`n"
     [System.IO.File]::WriteAllText($readmePath, $original)
     & $generator -RepositoryRoot $root
@@ -64,6 +66,38 @@ try {
     Assert-True ($result.StartsWith("# Repository`nBefore`n") -and $result.EndsWith("`nAfter`n")) 'Content outside markers changed.'
     & $generator -RepositoryRoot $root
     Assert-True ([System.IO.File]::ReadAllText($readmePath) -ceq $result) 'Generator must be idempotent.'
+
+    Add-Metadata 'io.github.mflisar.composetable.extra' 'core' '1.0.0' '20261028095223' 'Extra' 'https://github.com/MFlisar/Extra'
+    [System.IO.File]::WriteAllText($exclusionsPath, '{"exclusions":[{"artifact":"io.github.mflisar.composetable","reason":"Renamed"}]}')
+    & $generator -RepositoryRoot $root
+    $filtered = [System.IO.File]::ReadAllText($readmePath)
+    Assert-True (-not $filtered.Contains('[io.github.mflisar.composetable]')) 'Excluded group must not appear.'
+    Assert-True ($filtered.Contains('[io.github.mflisar.composetable.extra]')) 'Exclusions must match exact group IDs.'
+    Assert-True ($filtered.Contains('[io.github.mflisar.composedialogs]')) 'Unexcluded groups must remain.'
+    & $generator -RepositoryRoot $root
+    Assert-True ([System.IO.File]::ReadAllText($readmePath) -ceq $filtered) 'Filtered output must be idempotent.'
+    $excludedPom = Join-Path $root 'artifacts\io\github\mflisar\composetable\styled\0.0.2-alpha01\styled-0.0.2-alpha01.pom'
+    Remove-Item -LiteralPath $excludedPom
+    & $generator -RepositoryRoot $root
+    Assert-True ([System.IO.File]::ReadAllText($readmePath) -ceq $filtered) 'Excluded groups must not require POMs.'
+    Add-Metadata 'io.github.mflisar.composetable' 'styled' '0.0.2-alpha01' '20261029095223' 'ComposeTable' 'https://github.com/MFlisar/ComposeTable'
+
+    [System.IO.File]::WriteAllText($exclusionsPath, '{"exclusions":[{"artifact":"io.github.mflisar.composetable","reason":""}]}')
+    $failed = $false
+    try { & $generator -RepositoryRoot $root } catch { $failed = $true }
+    Assert-True $failed 'An exclusion without a reason must fail explicitly.'
+    Assert-True ([System.IO.File]::ReadAllText($readmePath) -ceq $filtered) 'Invalid exclusions must not overwrite README.'
+
+    [System.IO.File]::WriteAllText($exclusionsPath, '{"exclusions":[{"artifact":"a.example","reason":"Renamed"},{"artifact":"a.example","reason":"Renamed"}]}')
+    $failed = $false
+    try { & $generator -RepositoryRoot $root } catch { $failed = $true }
+    Assert-True $failed 'Duplicate exclusions must fail explicitly.'
+    Assert-True ([System.IO.File]::ReadAllText($readmePath) -ceq $filtered) 'Duplicate exclusions must not overwrite README.'
+
+    [System.IO.File]::WriteAllText($exclusionsPath, '{"exclusions":[]}')
+    & $generator -RepositoryRoot $root
+    $result = [System.IO.File]::ReadAllText($readmePath)
+    Assert-True ($result.Contains('[io.github.mflisar.composetable]')) 'Removing an exclusion must restore the group.'
 
     Add-Metadata 'broken.example' 'core' '' 'invalid' 'Broken' 'https://github.com/MFlisar/Broken'
     $failed = $false

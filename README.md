@@ -16,9 +16,6 @@ Latest version per artifact group, including prereleases, taken from the most re
 | [io.github.mflisar.composethemer](https://github.com/MFlisar/maven-repository/tree/main/artifacts/io/github/mflisar/composethemer) | <code>2.0.1-testonly</code> | [ComposeThemer](https://github.com/MFlisar/ComposeThemer) |
 | [io.github.mflisar.kmpdevtools](https://github.com/MFlisar/maven-repository/tree/main/artifacts/io/github/mflisar/kmpdevtools) | <code>10.0.1</code> | [kmp-devtools](https://github.com/MFlisar/kmp-devtools) |
 | [io.github.mflisar.kmpdevtools.build-plugin](https://github.com/MFlisar/maven-repository/tree/main/artifacts/io/github/mflisar/kmpdevtools/build-plugin) | <code>10.0.1</code> | [kmp-devtools](https://github.com/MFlisar/kmp-devtools) |
-| [io.github.mflisar.kmpdevtools.plugins-build-gradle](https://github.com/MFlisar/maven-repository/tree/main/artifacts/io/github/mflisar/kmpdevtools/plugins-build-gradle) | <code>9.5.1</code> | [kmp-devtools](https://github.com/MFlisar/kmp-devtools) |
-| [io.github.mflisar.kmpdevtools.plugins-publish-gradle](https://github.com/MFlisar/maven-repository/tree/main/artifacts/io/github/mflisar/kmpdevtools/plugins-publish-gradle) | <code>9.5.1</code> | [kmp-devtools](https://github.com/MFlisar/kmp-devtools) |
-| [io.github.mflisar.kmpdevtools.plugins-settings-gradle](https://github.com/MFlisar/maven-repository/tree/main/artifacts/io/github/mflisar/kmpdevtools/plugins-settings-gradle) | <code>9.5.1</code> | [kmp-devtools](https://github.com/MFlisar/kmp-devtools) |
 | [io.github.mflisar.kmpdevtools.publish-plugin](https://github.com/MFlisar/maven-repository/tree/main/artifacts/io/github/mflisar/kmpdevtools/publish-plugin) | <code>10.0.1</code> | [kmp-devtools](https://github.com/MFlisar/kmp-devtools) |
 | [io.github.mflisar.kmpdevtools.settings-plugin](https://github.com/MFlisar/maven-repository/tree/main/artifacts/io/github/mflisar/kmpdevtools/settings-plugin) | <code>10.0.1</code> | [kmp-devtools](https://github.com/MFlisar/kmp-devtools) |
 | [io.github.mflisar.toolbox](https://github.com/MFlisar/maven-repository/tree/main/artifacts/io/github/mflisar/toolbox) | <code>8.0.0-alpha30</code> | [Toolbox](https://github.com/MFlisar/Toolbox) |
@@ -35,6 +32,8 @@ Latest version per artifact group, including prereleases, taken from the most re
 | Manual: **Rebuild Maven metadata** | Rebuild metadata and checksums, then update the table. |
 
 Manual workflows are available under **Actions**.
+
+To hide deprecated artifact groups from the table, add their exact group ID and a reason to `artifact-exclusions.json` in the repository root. This only affects the overview; published artifacts remain available.
 
 > **External publishers:** Pushes made with `GITHUB_TOKEN` do not trigger workflows.
 > To refresh the table, explicitly trigger `workflow_dispatch` for **Update README**
