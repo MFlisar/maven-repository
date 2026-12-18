@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../tasks/8.0.0-alpha32/tasks-8.0.0-alpha32.module",
+    "group": "io.github.mflisar.toolbox",
+    "module": "tasks",
+    "version": "8.0.0-alpha32",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "core",
+          "version": {
+            "requires": "8.0.0-alpha32"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tasks-jvm.jar",
+          "url": "tasks-jvm-8.0.0-alpha32.jar",
+          "size": 238855,
+          "sha512": "3f0743d78f974c1de6ea83f9d6283f8efe14f7fdc7e41e26bf6e16abe183dd6a42e50a21268a3d8af84e754fabc5e1f489c87efdb4d83e327eeb908dbf2f3df3",
+          "sha256": "d89c90f5cbbd8560a8b62d1c6535646752bf321b35780fb3017e02bca74961d1",
+          "sha1": "39868e82ae441d6d0f9f4a34d0e531246b4df006",
+          "md5": "fc9b489ead87baaec94174b458bae213"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "core",
+          "version": {
+            "requires": "8.0.0-alpha32"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material",
+          "module": "material-icons-core",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material",
+          "module": "material-icons-extended",
+          "version": {
+            "requires": "1.7.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tasks-jvm.jar",
+          "url": "tasks-jvm-8.0.0-alpha32.jar",
+          "size": 238855,
+          "sha512": "3f0743d78f974c1de6ea83f9d6283f8efe14f7fdc7e41e26bf6e16abe183dd6a42e50a21268a3d8af84e754fabc5e1f489c87efdb4d83e327eeb908dbf2f3df3",
+          "sha256": "d89c90f5cbbd8560a8b62d1c6535646752bf321b35780fb3017e02bca74961d1",
+          "sha1": "39868e82ae441d6d0f9f4a34d0e531246b4df006",
+          "md5": "fc9b489ead87baaec94174b458bae213"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "tasks-jvm-sources.jar",
+          "url": "tasks-jvm-8.0.0-alpha32-sources.jar",
+          "size": 25679,
+          "sha512": "c4ce701615e6684ba86ac5613337436d16c54ff84d7237ae25b7a52f9a20b032b96e72137ca3c5b230638cb164da7b93de32ab0426d2a4416fb441fe2fba1021",
+          "sha256": "04ad54c32f508e3e45cc5046c219703e93b83ed5b1dcb042d4b3b1d87971aae8",
+          "sha1": "da4c2d30bd787143d9df1daf3b8d084f1374fdd7",
+          "md5": "57e3537164694968edbf197641c1dd07"
+        }
+      ]
+    }
+  ]
+}

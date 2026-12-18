@@ -1,0 +1,168 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../proversion/8.0.0-alpha32/proversion-8.0.0-alpha32.module",
+    "group": "io.github.mflisar.toolbox",
+    "module": "proversion",
+    "version": "8.0.0-alpha32",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "core",
+          "version": {
+            "requires": "8.0.0-alpha32"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "proversion.aar",
+          "url": "proversion-android-8.0.0-alpha32.aar",
+          "size": 163197,
+          "sha512": "0a8e8bf953709976e86676c6da9dc7deca12f5c3d61435d507a1e6b57034a289f9f38e815a7b16f4dbbba5523032ace41749ba6769bf66ac0e81fc0df46dee2f",
+          "sha256": "f8b4d716165ee1c3937aa85d7e98a94d9af3c1ba85c242455f444f4d93e5d302",
+          "sha1": "7be626c995d49031bb23176ad76b52ab221861e9",
+          "md5": "b92a417c99c2b3992a83ec7ed2cba130"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mflisar.toolbox",
+          "module": "core",
+          "version": {
+            "requires": "8.0.0-alpha32"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material",
+          "module": "material-icons-core",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material",
+          "module": "material-icons-extended",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui-tooling-preview",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "io.github.mflisar.kotpreferences",
+          "module": "core",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "io.github.mflisar.composestyled",
+          "module": "styled-composedialog",
+          "version": {
+            "requires": "0.0.1-alpha57"
+          }
+        },
+        {
+          "group": "io.github.hyochan",
+          "module": "kmp-iap",
+          "version": {
+            "requires": "4.5.2"
+          },
+          "attributes": {
+            "com.android.build.api.attributes.ProductFlavor:platform": "play"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "proversion.aar",
+          "url": "proversion-android-8.0.0-alpha32.aar",
+          "size": 163197,
+          "sha512": "0a8e8bf953709976e86676c6da9dc7deca12f5c3d61435d507a1e6b57034a289f9f38e815a7b16f4dbbba5523032ace41749ba6769bf66ac0e81fc0df46dee2f",
+          "sha256": "f8b4d716165ee1c3937aa85d7e98a94d9af3c1ba85c242455f444f4d93e5d302",
+          "sha1": "7be626c995d49031bb23176ad76b52ab221861e9",
+          "md5": "b92a417c99c2b3992a83ec7ed2cba130"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "proversion-android-sources.jar",
+          "url": "proversion-android-8.0.0-alpha32-sources.jar",
+          "size": 18575,
+          "sha512": "f46df9ebfec903b7c38574ea3fc9556de33489125c626d42ae0b22cf050dce9990866746558542345d6e7e504b2881ce4d51e6c2c09a48761d7236d62c70ae50",
+          "sha256": "a6bdac51d4c523bd57a66441127680349a477c4e90ad73578e0d1f3b813ef83d",
+          "sha1": "69d80ca4f233bffbb28ca5c4c50f31a35ad05fd5",
+          "md5": "f8010d764d6b7c8e189f9b54f5a6e695"
+        }
+      ]
+    }
+  ]
+}
