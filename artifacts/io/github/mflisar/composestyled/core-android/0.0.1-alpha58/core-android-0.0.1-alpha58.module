@@ -1,0 +1,151 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../core/0.0.1-alpha58/core-0.0.1-alpha58.module",
+    "group": "io.github.mflisar.composestyled",
+    "module": "core",
+    "version": "0.0.1-alpha58",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.components",
+          "module": "components-resources",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core.aar",
+          "url": "core-android-0.0.1-alpha58.aar",
+          "size": 2002520,
+          "sha512": "70be8ae4ea7bc0578a97f76ad47214628db284075ce56c94268c736f2a3dd3e479f30fd1ceb2c088f68ba6a6f72f147ffd63c5a2edef1c0a2e65e3522c5fad6f",
+          "sha256": "0e35b07bf06b0fff37ec9a8c413ac25d4586a3e43f0e8971bb8ef4a23cc75a88",
+          "sha1": "7ed6515d3ec7c78946b6ad43c0f26859be60da2c",
+          "md5": "be6b2d400d950c488b614fddb06106ca"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.components",
+          "module": "components-resources",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui-backhandler",
+          "version": {
+            "requires": "1.12.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core.aar",
+          "url": "core-android-0.0.1-alpha58.aar",
+          "size": 2002520,
+          "sha512": "70be8ae4ea7bc0578a97f76ad47214628db284075ce56c94268c736f2a3dd3e479f30fd1ceb2c088f68ba6a6f72f147ffd63c5a2edef1c0a2e65e3522c5fad6f",
+          "sha256": "0e35b07bf06b0fff37ec9a8c413ac25d4586a3e43f0e8971bb8ef4a23cc75a88",
+          "sha1": "7ed6515d3ec7c78946b6ad43c0f26859be60da2c",
+          "md5": "be6b2d400d950c488b614fddb06106ca"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "core-android-sources.jar",
+          "url": "core-android-0.0.1-alpha58-sources.jar",
+          "size": 235346,
+          "sha512": "719c6e4a9b5cda8b1416d2be378a06b3f78bc1460ad1e8952bc5b35a3d7523bd7478a6a1f9abaaf416e072e95764c80e05524d088664742c29603c06426de06b",
+          "sha256": "019e879e32ac13539711680bbd40002606d6e14dd5987441ee28c16d894ac9e2",
+          "sha1": "7e3357710e34e6dc43928dd5882b95d6fea2c394",
+          "md5": "29e481c4e0c5fa72edf27e8cbdcfc16e"
+        }
+      ]
+    }
+  ]
+}
